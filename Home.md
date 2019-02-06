@@ -1,3 +1,13 @@
-Welcome to the modux wiki!
+# MODUX
 
-Please use > npm run docs to generate a documentation.
+## Install
+
+``` npm install modux --save ```
+
+## Documentation
+
+```npm run docs```
+
+## Testing
+
+```npm run test```
